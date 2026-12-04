@@ -136,7 +136,7 @@ Antes de executar o projeto, é necessário ter instalado:
 Abra o terminal e execute:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/enzosabbado/netwatch-lite.git
 ```
 
 Entre na pasta do projeto:
@@ -145,7 +145,6 @@ Entre na pasta do projeto:
 cd netwatch
 ```
 
-> Substitua `URL_DO_REPOSITORIO` pelo endereço HTTPS do repositório público no GitHub.
 
 ### 4.2. Criar o ambiente virtual
 
@@ -277,24 +276,16 @@ A demonstração do NetWatch Lite apresenta o funcionamento da automação, desd
 
 O programa realiza as verificações dos serviços configurados, identificando seus estados e medindo os tempos de resposta.
 
-<!-- Substitua pelo caminho da captura de tela da execução real -->
-![Execução do NetWatch Lite](docs/images/execucao-monitoramento.png)
 
 ### 5.2. Relatório JSON
 
 Os resultados são organizados em um arquivo JSON, permitindo consultar informações da última verificação realizada.
 
-<!-- Substitua pelo caminho da captura de tela do relatório real -->
-![Relatório JSON](docs/images/relatorio-json.png)
 
 ### 5.3. Notificação pelo Telegram
 
 Quando uma mudança relevante de estado é identificada, o bot envia uma notificação ao usuário pelo Telegram.
 
-<!-- Substitua pelo caminho da captura de tela real da notificação -->
-![Notificação do Telegram](docs/images/notificacao-telegram.png)
-
-> **Observação:** as imagens acima são referências para a documentação. Adicione capturas de tela reais do seu projeto nos caminhos indicados para completar esta seção.
 
 ---
 
@@ -310,6 +301,7 @@ Embora o NetWatch Lite já execute as funções principais de monitoramento e no
 
 ## Autor
 
+Enzo Sabbado Gonçalves
 Desenvolvido como projeto acadêmico para a disciplina **Automação e Programabilidade em Redes**.
 
 **Projeto:** NetWatch Lite  
